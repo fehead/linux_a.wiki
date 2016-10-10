@@ -1,1 +1,23 @@
-Welcome to the kernel wiki!
+# 라즈베리 파이 2 정보
+ * [ 라즈베리파이 1, 2 cp15 registers ](https://github.com/iamroot12CD/linux/wiki/raspberrypi2_cp15)
+ * [ 라즈베리파이 1 GPIO 관련 데이터 시트 91페이지 참고 ](https://www.raspberrypi.org/documentation/hardware/raspberrypi/bcm2835/BCM2835-ARM-Peripherals.pdf)
+ * [ 라즈베리파이 ATAGS 정보 ](https://www.raspberrypi.org/forums/viewtopic.php?t=10889&p=123721)
+ * [ 라즈베리파이2 kernel 4.1.6 부팅 로그 ](https://github.com/iamroot12CD/linux/wiki/raspberrypi2_bootinglog)
+ * [ 라즈베리파이2 kernel 4.1.6 config 파일 ](https://github.com/iamroot12CD/linux/wiki/raspberrypi2_config)
+ * [ 라즈베리파이2 kernel 4.1.6 fdt(DTB) 파일 ](https://github.com/iamroot12CD/linux/wiki/raspberrypi2_fdt)
+ * [ QEMU를 이용한 라즈베리파이2 커널 디버깅 ](https://github.com/iamroot12CD/linux/wiki/raspberrypi2_kernel_debug)
+ * [ 라즈베리 파이 커널 크로스 컴파일 방법 ](https://www.raspberrypi.org/documentation/linux/kernel/building.md)
+ * [ Emulate Rapberry Pi 2 in QEMU](http://blog.3mdeb.com/2015/12/30/emulate-rapberry-pi-2-in-qemu)
+ * [ ARM Architecture Reference Manual ](https://www.scss.tcd.ie/~waldroj/3d1/arm_arm.pdf)
+ * [ Cortex™-A7 MPCore™ Technical Reference Manual Revision: r0p5 ](http://infocenter.arm.com/help/topic/com.arm.doc.ddi0464f/DDI0464F_cortex_a7_mpcore_r0p5_trm.pdf)
+
+# 기타
+ * [ iamroot 12 git 사용법 ](iamroot12_git)
+ * [ 우분투 14.04환경에서 qemu에 ARM리눅스 에뮬레이터 환경 만들기 - 노루 ](http://norus.tistory.com/38)
+ * [ GDB 명령어 정리 ](http://blog.naver.com/euclid1001/40179341273)
+ * [ iamroot arm10a 레퍼런스/매뉴얼 모음 ](https://github.com/iamroot10a/references)
+ * [ 누구나 쉽게 이해할 수 있는 Git 입문 ](http://backlogtool.com/git-guide/kr/)
+ * [ LWN ](http://lwn.net/)
+ * [ LKML ](https://lkml.org/)
+ * [ Linux Kernel Map ](http://www.makelinux.net/kernel_map/)
+ * [ Linux Documentation ](http://linux.die.net/)
