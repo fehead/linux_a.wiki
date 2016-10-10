@@ -31,10 +31,10 @@
 		 이 내용에 관해서는 구글 검색을 참조할 것.
 
 ##  남의 프로젝트에 내 커밋 올리기 (pull request)
-   * 남의 프로젝트를 내 계정으로 fork 한다. (https://github.com/iamroot12a/linux 에 접속하여, 상단에 fork 누를 것!!)
+   * 남의 프로젝트를 내 계정으로 fork 한다. (https://github.com/iamroot12a/kernel 에 접속하여, 상단에 fork 누를 것!!)
 
 ```shell
-   git clone "주소"
+   git clone https://github.com/iamroot12a/kernel.git
 ```
 
    * 항상 최신으로 유지하기 위해 upstream 등록
